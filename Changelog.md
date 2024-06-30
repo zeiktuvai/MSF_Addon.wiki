@@ -1,5 +1,3 @@
-# Changelog
-
 ## [1.6.0]
 - Added Area fortification system on a trigger.
     - Spawns infantry in buildings, vehicles, armor and turrets in a trigger area.

@@ -1,7 +1,7 @@
 # Mission Support Foundation for Arma 3
 
 [Download on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3229844515)  
-[Change Log](ChangeLog.md)  
+[Change Log](https://github.com/zeiktuvai/MSF_Addon/wiki/ChangeLog)  
 
 The MSF project is a collection of scripts and resources to make building story driven unique experiences far easier in Arma 3.  Instead of copying and pasting a bunch of scripts into the mission folder and using `execVM` to run them, I took on the task of incorporating all of them into a addon that can be installed through the workshop.
 
