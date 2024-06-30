@@ -26,7 +26,7 @@ This mod makes use of **ACE 3** (and by extionsion **CBA**), which is needed for
     - Infinite fuel.
     - Vehicle Damage reduction.
 - Player Preferences:
-    - Add a Addon Preference item to disable ACE Medical unconciousness for players.
+    - Addon option to disable ACE Medical unconciousness for players.
 - Mission Systems:
     - Inventory generation system for vehicles and containers.
     - Random infantry/vehicle patrol generation in a trigger area.
