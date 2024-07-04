@@ -1,3 +1,12 @@
+## [2.0.0]
+- added all previous loadouts as units under NATO (MSF)
+	- Replace all respawnInventory loadouts with new MSF units
+    - Added TFAR option to replace unit radios with TFAR radios.
+	**Make sure to remove MSF_Config.hpp line from your description ext**
+- changed number of base items that spawn in inventory gen
+- fixed bug that causes inv gen system to panic in new scenario
+- optimized patrol and fortify code to reduce stuttering when playing locally, but spawn as quickly as possible when on a dedicated server.
+
 ## [1.6.0]
 - Added Area fortification system on a trigger.
     - Spawns infantry in buildings, vehicles, armor and turrets in a trigger area.
