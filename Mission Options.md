@@ -8,6 +8,9 @@ Adds special actions to the GM unit to add QOL features to gameplay. Avaliable G
 - Reveal all enemies on map only to GM.  
 - Spawn an ACE Arsenal crate that can be interacted with to remove it when done.  
 
+**Persist Vehicle Customizations**
+Any vehicle that is customized (in the garage) and linked to a respawn will keep its customizations on respawn.
+
 ## Multiplayer Options
 
 **Respawn on Player**  

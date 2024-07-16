@@ -25,3 +25,7 @@ This tool sets up a unit (usually an NPC) to start a conversation defined in Cfg
 When enabled, it takes the provided class path (i.e. MyAwesomeMission >> Briefing) and sets up an ACE interaction menu option to start the conversation.
 
 You can also provide a Task ID to complete when the conversation starts, and code to run when the conversation starts.
+
+## Timed Interaction
+
+This option is on most placeable objects, when enabled it creates an ACE interaction menu option on the object that when selected will play a progress bar timer, then execute a code block on completion.

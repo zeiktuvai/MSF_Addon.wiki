@@ -1,3 +1,8 @@
+## [2.0.1]
+- Updated multiplayer config option to remove respawn inventory (which was causing loadout issues).
+- Added properties to most placeable objects to create an ACE interaction menu item on an object with a progress timer that executes code on completion.
+- Added a mission property and code to apply any vehicle customizations (in the garage) applied to any vehicle linked to a vehicle respawn so that they persist on respawn.
+
 ## [2.0.0]
 - added all previous loadouts as units under NATO (MSF)
 	- Replace all respawnInventory loadouts with new MSF units
