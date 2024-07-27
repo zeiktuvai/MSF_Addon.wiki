@@ -25,5 +25,21 @@ This tool generates units to fortify a trigger area.  The following types can be
 - Static Vehicles
 - Static Armor
 - Turrets
+- Air unitss
 
 Class types for spawning are located in Attributes > Mission Support Foundation > MSF Properties.
+
+## Supply Areas
+
+This tool is used to define an area to spawn random supplies inside.  This trigger allows for the spawning of:
+- Supplies and Ammo
+- Vehicle ammo crates
+- Fuel canisters
+
+## Wave spawns
+
+This tool generates waves of enemy units when the trigger is activated.  Can set number of waves and interval between.
+- Infantry
+- Vehicles
+- Armor
+- Air units

@@ -29,3 +29,7 @@ You can also provide a Task ID to complete when the conversation starts, and cod
 ## Timed Interaction
 
 This option is on most placeable objects, when enabled it creates an ACE interaction menu option on the object that when selected will play a progress bar timer, then execute a code block on completion.
+
+## Retain Vehicle Customization
+
+When enabled, any vehicle attached to a vehicle respawn module will retain it's customizations upon respawn.
