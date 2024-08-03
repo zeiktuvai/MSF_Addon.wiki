@@ -1,3 +1,9 @@
+# Unit Configuration
+
+> Note that in v2.1.3 the MSF Properties window was removed in favor of MissionClassesConfig.hpp.
+
+Units and inventory are pre-configured in the mod, however it can be overriden by placing a MissionClassesConfig.hpp file in the root of your scenario folder.  An example of this file can be found on GitHub [here](https://github.com/zeiktuvai/MSF_Addon/blob/v2.1.4/SetupFiles/MissionClassesConfig.hpp).
+
 ## Random Patrol Generator
 
 This tool can generate a patrol with a number of waypoints across a defined area.  To configure, place a `Trigger MSF Patrol` down and size it to the area you want to be patrolled (Really small areas of less than 100m and areas larger than 3000m may yeild unexpected results).
