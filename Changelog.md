@@ -71,7 +71,7 @@
 - Added infinite fuel attribute and handler
 - Updated inventory generation system to not overwrite inventory of vehicle if loading is enable and vehicle is enabled for persistence
 
-## [1.1] - Fixes
+## [1.1]
 - Fixed errors and testing code remnants from inventory generation system.
 
 ## [1.0] - Initial Release
