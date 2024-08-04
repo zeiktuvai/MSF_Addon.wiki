@@ -30,11 +30,12 @@ This mod makes use of **ACE 3** (and by extionsion **CBA**), which is needed for
     - Inventory generation system for vehicles and containers.
     - Random infantry/vehicle patrol generation in a trigger area.
     - Trigger area fortification system to spawn infantry in buildings, vehicles, armor and turrets.
-    - Wave defense trigger.
-    - Random supplies spawn in trigger area.
+    - Trigger to spawn waves of enemies when players enter area.
+    - Trigger to spawn random supplies in the trigger area when players are near.
 - Modules
     - Destroy buildings in area module.
 - Helpers
     - NPC Conversation Dialog options.
     - Customizable ACE Menu interaction with progress bar timer.
 - Persistence module for persisting vehicle data between missions.
+- Custom units with custom loadouts. (usually for TFY missions).
