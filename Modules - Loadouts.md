@@ -1,1 +1,0 @@
-In v2.0 the respawn inventory system has been completely removed and replaced by placeable units under NATO (MSF).

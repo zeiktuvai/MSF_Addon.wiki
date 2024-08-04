@@ -8,8 +8,14 @@ Adds special actions to the GM unit to add QOL features to gameplay. Avaliable G
 - Reveal all enemies on map only to GM.  
 - Spawn an ACE Arsenal crate that can be interacted with to remove it when done.  
 
-**Persist Vehicle Customizations**
+**Persist Vehicle Customizations**  
 Any vehicle that is customized (in the garage) and linked to a respawn will keep its customizations on respawn.
+
+**Add units to Zeus**  
+Add all spawned units to every zeus module placed in the mission.  
+
+**Disable Trigger Height Limit**  
+All triggers that spawn units (Patrol, Fortify, Wave Defense and Supply) are limited to 50m height to prevent mass trigger activiation as aircraft zoom past.  Enabling this removes that limit.  
 
 ## Multiplayer Options
 

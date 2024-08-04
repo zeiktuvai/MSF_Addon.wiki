@@ -4,6 +4,10 @@
 
 Units and inventory are pre-configured in the mod, however it can be overriden by placing a MissionClassesConfig.hpp file in the root of your scenario folder.  An example of this file can be found on GitHub [here](https://github.com/zeiktuvai/MSF_Addon/blob/v2.1.4/SetupFiles/MissionClassesConfig.hpp).
 
+> **Trigger Height Limit**
+> In v2.1.4 a height limit check box was added to `MSF Settings` in the `Attirbutes` menu.  Now by default all spawn triggers are height limited to 50 meters to prevent air units from zooming past and activating a bunch of triggers putting strain on players PC's.  
+> Checking this box, removes that height limit (If you had a mission designed more for air units or something).
+
 ## Random Patrol Generator
 
 This tool can generate a patrol with a number of waypoints across a defined area.  To configure, place a `Trigger MSF Patrol` down and size it to the area you want to be patrolled (Really small areas of less than 100m and areas larger than 3000m may yeild unexpected results).
