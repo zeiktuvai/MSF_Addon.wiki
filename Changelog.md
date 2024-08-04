@@ -1,3 +1,24 @@
+## [2.2.0]
+- Added "Destroy Buildings" module to destroy buildings and add building fires in the module area.
+
+## [2.1.4]
+- Updated spawn triggers (Fortify, Patrol, Supply, Wave) to have a configurable height limit.
+- moved properties menu in favor of mission config file.
+
+## [2.1.3]
+- Added the ability to have a local config file to dictate unit/inventory spawn instead of eden text boxes.
+- Added code to use defaults if local config entries are missing instead of returning an empty array.
+- Updated units to not have Thermal NVGS.
+- Updated night units to actually have silencers on weapons that can have them.
+- Updated patrol triggers to get unit spawn classes from config.
+- Fixed bug in progress bar action code causing it not to appear in multiplayer.
+
+## [2.1.2]
+- Fixed but in SpawnUnitsInSafePosition that caused units to spawn in weird places.
+
+## [2.1.1]
+- Fixed a bug in GetUnitClasses that returns an incorrect variable format causing wave spawns not to work.
+
 ## [2.1.0]
 - Added Vehicle customization persitence.
 - Added area infantry patrol to fortify trigger.
