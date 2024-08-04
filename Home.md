@@ -15,8 +15,6 @@ This mod makes use of **ACE 3** (and by extionsion **CBA**), which is needed for
 
 # Feature Set
 
-- Loadout management system (Respawn loadouts and initial spawn loadout) with multiple classes and uniform types.
-- Persistence module for persisting vehicle data between missions.
 - Multiplayer options:
     - Make every player a respawn point.
     - Make players that join in progress spawn near other players instead of at the start.
@@ -25,9 +23,15 @@ This mod makes use of **ACE 3** (and by extionsion **CBA**), which is needed for
 - Vehicle Options:
     - Infinite fuel.
     - Vehicle Damage reduction.
+    - Persist customizations on respawn.
 - Player Preferences:
     - Addon option to disable ACE Medical unconciousness for players.
 - Mission Systems:
     - Inventory generation system for vehicles and containers.
     - Random infantry/vehicle patrol generation in a trigger area.
     - Trigger area fortification system to spawn infantry in buildings, vehicles, armor and turrets.
+    - Wave defense trigger.
+    - Random supplies spawn in trigger area.
+- Modules
+    - Destroy buildings in area module.
+- Persistence module for persisting vehicle data between missions.

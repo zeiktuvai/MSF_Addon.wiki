@@ -1,4 +1,4 @@
-# Unit Configuration
+## Unit Configuration
 
 > Note that in v2.1.3 the MSF Properties window was removed in favor of MissionClassesConfig.hpp.
 
