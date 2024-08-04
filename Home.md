@@ -34,4 +34,7 @@ This mod makes use of **ACE 3** (and by extionsion **CBA**), which is needed for
     - Random supplies spawn in trigger area.
 - Modules
     - Destroy buildings in area module.
+- Helpers
+    - NPC Conversation Dialog options.
+    - Customizable ACE Menu interaction with progress bar timer.
 - Persistence module for persisting vehicle data between missions.
