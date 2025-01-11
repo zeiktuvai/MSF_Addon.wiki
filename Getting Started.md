@@ -1,6 +1,4 @@
-1. After installing the mod, add this line `[player] call MSF_fnc_Init;` to your InitPlayerLocal.sqf in the mission folder. (If you do not have them currently you can copy the example ones on GitHub or create them yourself.)
-
-2. It is highly recommended to configure Multiplayer options for the loadout system and respawns work correctly.  A conveinient menu option has been added to do that for you, just navigate to `Attributes > Mission Support Foundation` and select `Configure Multiplayer`.
+It is highly recommended to configure Multiplayer options for the loadout system and respawns work correctly.  A conveinient menu option has been added to do that for you, just navigate to `Attributes > Mission Support Foundation` and select `Configure Multiplayer`.
 
 > One other thing of interest is that for some odd reason, when playing multiplayer `respawnOnStart` is enabled.  To fix this so you don't have to respawn when starting the mission, add the line `respawnOnStart = -1;` to your `description.ext`.
 
