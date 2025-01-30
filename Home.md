@@ -28,12 +28,13 @@ This mod makes use of **ACE 3** (and by extionsion **CBA**), which is needed for
     - Addon option to disable ACE Medical unconciousness for players.
 - Mission Systems:
     - Inventory generation system for vehicles and containers.
-    - Random infantry/vehicle patrol generation in a trigger area.
-    - Trigger area fortification system to spawn infantry in buildings, vehicles, armor and turrets.
-    - Trigger to spawn waves of enemies when players enter area.
-    - Trigger to spawn random supplies in the trigger area when players are near.
 - Modules
     - Destroy buildings in area module.
+    - Spawn infantry/vehicle patrol in an area.
+    - Spawn logistics in an area.
+    - Fortify an area with infantry in buildings, vehicles, turrets, etc.
+    - Wave module for spawning waves of enemies to attack an area that players need to defend.
+    - Spawn unit class override module.
 - Helpers
     - NPC Conversation Dialog options.
     - Customizable ACE Menu interaction with progress bar timer.
