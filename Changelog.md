@@ -1,3 +1,67 @@
+
+## [2.8.0]
+- Added Road Checkpoint generation module.
+- Added more compositions to the supply module (including armory and food).
+- Updated Dead/Empty unit module to use a trigger created via code instead of a linked trigger to optimize spawn efficiency.
+- Reorganized and optimized a bunch of code.
+
+## [2.7.2]
+- Fixed bug in module config
+
+## [2.7.1]
+- Updated Dead Unit module to spawn empty vehicles/armor/trucks
+
+## [2.7.0]
+- Added option to disable enemy plane spawns in antistasi.
+- Added module to spawn dead units within a module area.
+- Reorganized and streamlined some code.
+
+## [2.6.0]
+- Added logistics spawn module, to spawn different compositions to help players along their journey.
+
+## [2.5.2]
+- Fixed module activation bug causing it to get stuck on an incorrect activation method.
+- Added trigger classes back in to prevent crashes.
+
+## [2.5.1]
+- Removed reference to removed function.
+
+## [2.5.0]
+- Converted all "MSF Triggers" Into modules. WARNING: If you have any MSF Triggers in your missions they will no longer work and will need to be updated. (Sorry, there was just no good way to provide backwards compatibility).
+- Some fixes to patrol route generation.
+
+## [2.4.0]
+`NOTE: Adding code to initPlayerLocal.sqf in your mission folder is no longer necessary. The method has been left in for compatibility, but it does nothing; please remove it when possible.`
+
+- Moved functions from MSF_fnc_Init into MissionInit so they are executed automatically upon player join.
+- Moved functions out of Units Addon and into MSF main.
+- Updated JIPSpawnNearPlayer to work correctly.
+- Updated MSF_fnc_Init to do nothing.
+- Updated TFY internal items.
+- Removed dependency of adding `[] call MSF_fnc_Init` into `initPlayerLocal.sqf`
+
+## [2.3.4]
+- Internal TFY updates
+
+## [2.3.3]
+- Updated magazine config into three "sets", can be enabled or disabled in the mission config.
+- Updated spawn triggers so that they now can spawn independent and blufor forces.
+
+## [2.3.2]
+- Various bug fixes.
+- Fixed spawn on player.
+
+## [2.3.1]
+- Fixed bug in Join on Player causing it not to work.
+
+## [2.3.0]
+- Moved winter units into a separate mod to remove the default dependency on NATO Winter Units
+- Removed ALL custom units into a separate mod.
+
+## [2.2.1]
+- Added interval mission setting to set the interval at which the infinite fuel handler refills all enabled vehicles.
+- Added height limit check box and activation size to triggers and removed the mission wide check box.
+
 ## [2.2.0]
 - Added "Destroy Buildings" module to destroy buildings and add building fires in the module area.
 
