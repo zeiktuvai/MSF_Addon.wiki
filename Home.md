@@ -20,23 +20,31 @@ This mod makes use of **ACE 3** (and by extionsion **CBA**), which is needed for
     - Make players that join in progress spawn near other players instead of at the start.
     - Enable an option to add an End Mission ACE Menu item when a trigger is activated so players can choose when to end the mission.
     - Enable a player unit as a GM with special menu options.
+    - Module for random start spawns.
+    - Module to spawn destroyed vehicle at random spawn.
 - Vehicle Options:
     - Infinite fuel.
     - Vehicle Damage reduction.
     - Persist customizations on respawn.
 - Player Preferences:
     - Addon option to disable ACE Medical unconciousness for players.
+    - Option to disable enemy planes in antistasi.
 - Mission Systems:
     - Inventory generation system for vehicles and containers.
-- Modules
+- Intel System:
+    - Add spawned checkpoints, supplies and dead units/empty vehicles modules as intel items.
+    - Add custom intel item via module.
+    - Set units/objects as intel providers.
+    - Intel level to restrict high value intel items to higher levels.
+- Modules:
     - Destroy buildings in area module.
     - Spawn infantry/vehicle patrol in an area.
     - Spawn logistics in an area.
     - Fortify an area with infantry in buildings, vehicles, turrets, etc.
     - Wave module for spawning waves of enemies to attack an area that players need to defend.
     - Spawn unit class override module.
-- Helpers
+    - Spawn dead units/empty vehicles in an area.
+- Helpers:
     - NPC Conversation Dialog options.
     - Customizable ACE Menu interaction with progress bar timer.
 - Persistence module for persisting vehicle data between missions.
-- Custom units with custom loadouts. (usually for TFY missions).
