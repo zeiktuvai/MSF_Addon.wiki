@@ -1,2 +1,2 @@
 Table Of Contents  
-[HOME](Home.md)
+[HOME](https://github.com/zeiktuvai/MSF_Addon/wiki)
