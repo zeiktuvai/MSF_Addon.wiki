@@ -34,7 +34,7 @@ Sets the intel level programmatically.
 | --- | :---: |
 | **Int** | Intel level from 1-4 |
 
-#### Returns
+#### Return
 Nothing
 
 ### MSF_Intel_fnc_GetGatheredIntelCount
@@ -47,7 +47,7 @@ Gets the current count of discovered intel items for scripting or display purpos
 #### Parameters
 None
 
-#### Returns
+#### Return
 
 |  Type |  |
 | --- | :---: |

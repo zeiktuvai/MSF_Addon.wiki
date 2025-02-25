@@ -52,3 +52,7 @@ Air: These classes are used when spawning Heli's.
 Turrets: These classes are used for spawning static turrets.
 Units: These classes are used to fill vehicles and for logistics location spawns.
 Patrol Vehicles: These classes are used exclusively for spawning vehicle patrols.
+
+## Better Show/Hide Module
+
+Does the same thing as the BI Module except it will hide the synced units on mission start and show them when players enter the trigger area.  Then will hide the synced objects again when players leave the area.

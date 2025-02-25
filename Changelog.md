@@ -1,3 +1,43 @@
+## [2.10.0]
+- **Moved Inventory Generation from attribute to module.**
+- Added Drone spawn system (Drone Inventory Module, UAV Spawn and UGV Spawn).
+- Added ability to create ellipse/rectangle map marker for an intel item.
+- Updated fortify module to remove external code.
+- Updated fortify module to refine building spawn process.
+- Updated fortify module to allow for hiding/showing of synced units.
+
+## [2.9.7]
+- Added option to enable/disable intel features of the intel item module.
+- Added ability to have custom diary entry in the intel item module.
+- Added option to disable intel auto discovery (for missions where the intel provider and item are close together).
+- Updated building destroy module to destroy all buildings in area if chance set to %100.
+- Updated intel interaction to handle concurrent activation in multiplayer.
+
+## [2.9.6]
+- Added function to get weapons data for upcoming system.
+- Updated intel system to not show "Check for Intel" interaction if no more intel exists in the mission.
+- Removed remaining external class dependencies and switched to using vanilla assets.
+
+## [2.9.5]
+- Fixed bug in better show/hide module and other spawn modules that would cause vehicles to become disabled and hidden when outside of the area they were found in.
+- Added small amount of weapon attachments (optics, grips, muzzle, etc.) to armory logistics locations.
+- Added Checkpoint and Fortify modules as intel providers for the intel system.
+
+## [2.9.4]
+- Updated intel descriptions for different Supply Module spawn types.
+- Fixed initial object hide for MSF Show/Hide to also hide selected layer.
+
+## [2.9.3]
+- Added show/hide module
+- Fixed text error in Dead/Empty unit module
+
+## [2.9.2]
+- Added code to allow supply module spawned victim units to be intel providers.
+- Fixed bug causing non-existing item to try to be deleted when manually discovered.
+
+## [2.9.1]
+- Added code to make intel item become discovered if players discover the location randomly.
+
 ## [2.9.0]
 - Added the intel system that allows you to define intel providers and consumers to automatically set up varying intel items in a mission. (See wiki for more info).
 - small update to antistasi plane code.
