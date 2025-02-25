@@ -23,21 +23,32 @@ This module will set the intel level once activated by the synced trigger.
 
 ### MSF_Intel_fnc_SetIntelLevel
 ```cpp
-[2] call MSF_Intel_fnc_SetIntelLevel
+[2] call MSF_Intel_fnc_SetIntelLevel;
 ```
 
 Sets the intel level programmatically.
 
 #### Parameters
 
-|----------------|:----------------------:|  
-| **Level** Int  |   Intel level from 1-4 |
+| Type |  |
+| --- | :---: |
+| **Int** | Intel level from 1-4 |
 
-**Returns**
-N
-
-**Example**
+#### Returns
+Nothing
 
 ### MSF_Intel_fnc_GetGatheredIntelCount
+```cpp
+[] call MSF_Intel_fnc_GetGatheredIntelCount;
+```
+
 Gets the current count of discovered intel items for scripting or display purposes.
 
+#### Parameters
+None
+
+#### Returns
+
+|  Type |  |
+| --- | :---: |
+| **Int**  | Count of gathered intel items |
