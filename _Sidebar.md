@@ -8,12 +8,12 @@
 
 ## MSF Modules
 [Destroy Buildings](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#destroy-buildings)  
-[Random Patrol Modules](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#random-patrol-modules)
-[Area Fortification Module](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#area-fortification-module)
-[Logistics Module](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#logistics-module)
-[Wave Module](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#wave-module)
-[Unit Class Configuration Module](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#unit-class-configuration-module)
-[Better Show/Hide Module](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#better-showhide-module)
+[Random Patrol Modules](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#random-patrol-modules)  
+[Area Fortification Module](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#area-fortification-module)  
+[Logistics Module](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#logistics-module)  
+[Wave Module](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#wave-module)  
+[Unit Class Configuration Module](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#unit-class-configuration-module)  
+[Better Show/Hide Module](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#better-showhide-module)  
 
 ## Systems
-[Drone Inventory System](https://github.com/zeiktuvai/MSF_Addon/wiki/Systems---Drone-Inventory)
+[Drone Inventory System](https://github.com/zeiktuvai/MSF_Addon/wiki/Systems---Drone-Inventory)  
