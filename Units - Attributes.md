@@ -1,11 +1,3 @@
-## Inventory Generation System
-
-This system can be used to generate random inventory for a container. It works by using a weighted system of categories (Weapon Mags, Medical, Grenades, etc.) that can be set per container object (Vehicle, Supply Box, etc.).  When enabled on the object it works in one of two ways:  
-- It can use an exact number to generate items, using the weighted categories.
-- It can fill the container to %80 of it's max capacity using the weighted categories.  
-
-When weighting a category, they higher the number it is the higher the chance of it being picked.  To disable a category, move the slider all the way to the left to 0.1.
-
 ## Vehicle Toughness
 
 This adds a HandleDamage event handler to each vehicle that has toughness (I guess a more accurate term would be damage reduction) set higher than 0 that takes incoming damage and reduces it by the percentage set on the object (up to 95%).

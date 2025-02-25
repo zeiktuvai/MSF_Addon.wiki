@@ -1,3 +1,4 @@
+> **NOTE: This system will be re-worked in the near future.**
 ## MSF Persistence Module
 
 This module is designed to help mission makers persist data across missions.  It makes use of the `missionProfileNamespace` to store the data in a variable.  This does require some specific configuration as listed below.

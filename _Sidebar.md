@@ -16,4 +16,7 @@
 [Better Show/Hide Module](https://github.com/zeiktuvai/MSF_Addon/wiki/Modules#better-showhide-module)  
 
 ## Systems
-[Drone Inventory System](https://github.com/zeiktuvai/MSF_Addon/wiki/Systems---Drone-Inventory)  
+[Drone Inventory System](https://github.com/zeiktuvai/MSF_Addon/wiki/Systems---Drone-Inventory)
+[Intel System](https://github.com/zeiktuvai/MSF_Addon/wiki/Systems---Intel)
+- [Functions](https://github.com/zeiktuvai/MSF_Addon/wiki/Systems---Intel#functions)
+[Persistence System](https://github.com/zeiktuvai/MSF_Addon/wiki/Systems---Persistence)
