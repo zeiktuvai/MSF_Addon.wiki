@@ -89,7 +89,7 @@ Count of items to add to container
 `Fill` **bool** [false]  
 If true, `count` is ignored and the container is filled to %90 capacity
 
-`Weights` **array** [[1,1,1,1,1,1]]  
+`Weights` **array** [1,1,1,1,1,1]  
 Array of weights from 0..1 (the closer to 1 the more likely it is to be picked) in the format of:  
 `[Primary/Hgun Magazines, Launcher Ammo, Grenades, Weapon Attachments, Medical, Food]`
 
