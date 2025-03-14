@@ -21,3 +21,5 @@
     - [Functions](https://github.com/zeiktuvai/MSF_Addon/wiki/Systems---Intel#functions)
 - [Persistence System](https://github.com/zeiktuvai/MSF_Addon/wiki/Systems---Persistence)
 - [Inventory Generation System](https://github.com/zeiktuvai/MSF_Addon/wiki/Systems---Inventory)
+
+## [Functions](https://github.com/zeiktuvai/MSF_Addon/wiki/MSF_Functions)
