@@ -186,22 +186,26 @@
 ## [1.5.1]
 - Updated damage handler script to finally actually work properly on ALL clients.
 
-## [1.5]
+## [1.5.0]
 - Completely reworked how damage reduction works in game to combat multiplayer troubles.
 - Updated structure of mod to allow automatic build and deployment with HEMTT
 
-## [1.4]
+## [1.4.0]
 - Updated vehicle damage reduction function to take into account locality.
 - Updated dialog helper function to work properly in multiplayer.
 
-## [1.2]
+## [v1.3.0]
+- Added Conversation dialog helper.
+- Fine tuned some vehicle toughness parameters.
+
+## [1.2.0]
 - Added infinite fuel attribute and handler
 - Updated inventory generation system to not overwrite inventory of vehicle if loading is enable and vehicle is enabled for persistence
 
-## [1.1]
+## [1.1.0]
 - Fixed errors and testing code remnants from inventory generation system.
 
-## [1.0] - Initial Release
+## [1.0.0] - Initial Release
 - Brought over all functionality from the MSF scripts into the mod.
 - Implemented Persistence using object and mission attributes.
 - Implemented MSF functions using object and mission attributes.
