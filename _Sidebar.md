@@ -1,6 +1,6 @@
 # TOC
 - [**HOME**](https://github.com/zeiktuvai/MSF_Addon/wiki)  
-- [**Change Log**](https://github.com/zeiktuvai/MSF_Addon/wiki/Changelog)  
+- [**Change Log**](https://github.com/zeiktuvai/MSF_Addon/blob/428481044ca99b34fcd99fe6acfb84b316a9dfe0/notes/Changelog.md)  
 
 ## Getting Started
 - [Installation](https://github.com/zeiktuvai/MSF_Addon/wiki/Getting-Started)  
